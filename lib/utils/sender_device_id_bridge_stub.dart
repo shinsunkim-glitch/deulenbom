@@ -1,0 +1,3 @@
+String? getSenderDeviceIdForNotificationImpl() {
+  return null;
+}
